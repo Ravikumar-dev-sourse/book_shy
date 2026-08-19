@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookSky - Personal Book Tracker</title>
+    
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23fd6569'/><path d='M25 35c5-5 15-5 25 0v35c-10-5-20-5-25 0zm50 0c-5-5-15-5-25 0v35c10-5 20-5 25 0z' fill='none' stroke='white' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><path d='M50 35v35' stroke='white' stroke-width='6'/></svg>">
+    <link rel="stylesheet" href="booksky.css">
+</head>
+<body>
+    
+    <header class="navbar">
+        <h1><i class="fa-solid fa-book-open-reader"></i> BookSky</h1>
+    </header>
+
+    
+    <main class="main-container" id="bookContainer">
+       
+    </main>
+
+    
+    <button class="add-button" id="openPopupBtn" aria-label="Add New Book" title="Add Book">
+        <i class="fa-solid fa-plus"></i>
+    </button>
+
+   
+    <div class="overlay" id="overlay"></div>
+
+    
+    <div class="popup" id="popupModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <h3 id="modalTitle">Add New Book</h3>
+        <form id="bookForm">
+            <div class="input-group">
+                <input type="text" placeholder="Book Title" id="bookTitle" required autocomplete="off">
+            </div>
+            <div class="input-group">
+                <input type="text" placeholder="Book Author" id="bookAuthor" required autocomplete="off">
+            </div>
+            <div class="input-group">
+                <textarea placeholder="Short Description..." id="bookDescription" rows="4" required></textarea>
+            </div>
+            <div class="form-actions">
+                <button type="submit" class="btn-primary" id="addBookBtn">Add Book</button>
+                <button type="button" class="btn-secondary" id="cancelPopupBtn">Cancel</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="booksky.js"></script>
+</body>
+</html>

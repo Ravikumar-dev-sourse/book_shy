@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booksky</title>
+    <link rel="stylesheet" href="booksky.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<body>
+    <h1>BookSky</h1>
+    <button class="add-button">+</button>
+    <div class="overlap"></div>
+    <div class="popup">
+     <form>
+        <h3>ADD BOOK</h3>
+        <input type="text" placeholder="Book Title" id="Book-Title">
+        <input type="text" placeholder="Book Author" id="Book-Author">
+        <textarea placeholder="Short Description.." id="book-description"></textarea>
+        <button id="content-add">ADD</button>
+        <button id="cancel-popup">CANCEL</button>
+    </form>
+   </div>  
+   <div class="main-continer">
+       <div class="box-continer">
+          <h2>Robert Thing</h2>
+          <h5>Robert</h5>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error dolore accusantium, laborum, ducimus ipsa, a distinctio impedit delectus quisquam expedita odit vero temporibus ipsum consequatur tempore rem possimus quaerat perferendis.</p>
+          <button onclick="deletebook(event)">Delete</button>
+       </div>
+
+   </div>
+  
+   
+    <script src="booksky.js"></script>
+</body>
+</html>
